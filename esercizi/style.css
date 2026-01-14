@@ -1,0 +1,206 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: azure;
+}
+
+@media screen and (max-width: 768px) {
+    body {
+        background-color: brown;
+    }
+}
+
+p {
+   /* color:rgb(79, 22, 44) */
+  /* color: #f00 */
+  color:black;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 20px;
+  font-weight: 300;
+  margin: 10px;
+  }
+
+.bluex {
+    color:blue
+}
+
+div p {
+    color:green
+}
+
+.acqua {
+    font-family: fascinate;
+    font-size: 50px;
+    font-weight:800;
+    color:aquamarine;
+    text-decoration: underline;
+    text-align: center;
+    line-height: 2;
+    text-transform: uppercase;   
+    margin: 0 auto  
+}
+
+.bottone {
+    background-color: aqua;
+    border: 3px solid black;
+    border-radius: 50%;
+    margin: 0 auto;
+    padding: 5px;
+
+}
+.bottone:hover {
+        color: red;
+        }
+
+.div-marrone {
+    background-color: brown;
+    /* max-width: 800px */;
+    /* width: 80% */;
+    width: 100%;
+    min-height: 10px;
+
+   /* border: 2px solid black; */
+}
+
+.image {
+    margin: 10px;
+    height: 500px;
+    width: calc(100%-10px);
+    max-width: 500px;
+    border: 3px solid green;
+
+    background-image: url("img/Immagineasd.png");
+    /* background-size: 50% */;
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+@media screen and (max-width: 768px){
+    .image {
+        width: 100%;
+    }
+}
+
+.container {
+    /* width: 500px; */
+    width: 100%;
+    height: 1000px;
+    border: 2px solid black;
+    background-color: orange;
+    position: relative;
+    margin: 5px;
+}
+
+.square {
+    width: 100px;
+    height: 100px;
+}
+
+.yellow {
+    background-color: yellow;
+    position:sticky;
+    top:0
+}
+
+.pink {
+    background-color: pink;
+    /*position: fixed;
+    top: 200px;
+    left: 200px;*/
+    position: relative;
+    z-index: 2;
+}
+
+.green {
+    background-color: green;
+    /*position:relative;
+    top:0;
+    left:25px;*/
+    position: absolute;
+    top: 50px;
+    left: 50px;
+}
+
+.blue {
+    background-color: blue;
+}
+
+.container-1 {
+    /* width: 500px; lo faccio perchè senno diventa troppo e sborda */
+    width: 100%;
+    height: 300px;
+    background-color: lightblue !important;
+    margin: 5px;
+
+    display: flex;
+    /* flex-direction: column; */
+    flex-direction: row;
+    /* flex-wrap: wrap; */
+
+    /* justify-content: center; */
+    /* justify-content: space-around; */
+    /* justify-content: space-between; */
+
+    /* align-items: flex-start; */
+    /* align-items: stretch; */
+    /* align-items: center; */
+    align-items: center;
+}
+
+.item {
+    /* width: 50px; */
+    flex-basis: 250px;
+    /* height: 50px; */
+    font-size: 20px;
+    color: bisque;
+    font-weight: bold;
+    text-align: center;
+
+    background-color: blue;
+    border: 1px solid white;
+}
+
+.black {
+    background-color: black;
+    /* flex-grow: 2; */
+    flex-shrink: 0;
+    align-self: flex-start;
+}
+
+.white { 
+    background-color: white;
+    margin: 1px;
+    border-radius: 15%;
+    /* flex-grow: 3; */
+    align-self: self-end;
+}
+
+.red {
+    background-color: red;
+    align-self: stretch;
+    order: -1
+}
+
+.purple {
+    background-color: purple;
+    align-items: center;
+}
+
+.images {
+    display: flex;
+}
+
+.images img {
+    width: 50%;
+}
+
+
+
+
+
+

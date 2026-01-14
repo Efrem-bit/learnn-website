@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <!-- font -->
+     <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <!-- css -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    
+    <header class="header">
+        <div class="container header-container">
+            <div class="logo">Roy Riddle</div>
+            <nav class="menu">
+                <ul>
+                    <li><a href="#works">Works</a></li>
+                    <li><a href="#contacts">Contacts</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container hero-content">
+            <h1>Hi, I'm<br>Roy Riddle</h1>
+            <h3>Street Photographer<br>based in Milan</h3>
+            <a class="hero-cta" href="#works">Discover My Works</a>
+            </div>
+        </section>
+
+    <section class="works-menu">
+        <div class="container">
+            <ul>
+                <li><a class="button" href="#sea">Sea</a></li>
+                <li><a class="button" href="#london">London</a></li>
+                <!-- <li><a class="button" href="#">Light Trails</a></li> -->
+            </ul>
+        </div>
+    </section>
+
+    <section id="works" class="works">
+        <div class="container">
+
+            <!-- work item 1 -->
+
+            <div id="sea" class="works-item">
+                <div class="works-item-tags">Sea Photography \ Sardinia \ 2020</div>
+                <h2>Sea</h2>
+            </div>
+
+            <div class="work-info">
+                <div class="work-info-label">About</div>
+                <div class="work-info-content">
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Magni, modi?</p>
+                </div>
+            </div>
+
+            <div class="work-info">
+                <div class="work-info-label">Output</div>
+                <div class="work-info-content">
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Laboriosam eveniet unde nostrum quos nobis necessitatibus excepturi, doloribus quibusdam molestias est labore tenetur consectetur expedita id quisquam, possimus minima obcaecati dolores!</p>
+                </div>
+            </div>
+
+            <div class="images">
+                <img class="image-right" id="img-right" src="img/DSCF0951.jpg" alt="">
+                <img class="image-centre" src="img/DSCF0969.jpg" alt="">
+                <img class="image-left" src="img/DSCF0994.jpg" alt="">
+            </div>
+
+        <!-- work item 2 -->
+
+            <div id="london" class="works-item">
+                <div class="works-item-tags">Street \ London UK \ 2023</div>
+                <h2>London</h2>
+            </div>
+
+            <div class="work-info">
+                <div class="work-info-label">About</div>
+                <div class="work-info-content">
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Sed, voluptas!</p>
+                </div>
+            </div>
+
+            <div class="work-info">
+                <div class="work-info-label">About</div>
+                <div class="work-info-content">
+                    <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Ipsam voluptatum voluptate, dolore corrupti, sint impedit voluptatem ipsum excepturi, saepe similique sed deleniti nam! Quisquam cupiditate dicta adipisci laborum eum corrupti!</p>
+                </div>
+            </div>
+
+            <div class="images">
+                <img class="image-left" id="img-left" src="img/DSCF1181.jpg" alt="">
+                <img class="image-centre" src="img/DSCF1147.jpg" alt="" >
+                <img class="image-right" src="img/DSCF1190.jpg" alt="">
+            </div>
+        </div>
+    </section>
+<!-- contacts 1 -->
+
+    <section id="contacts" class="contacts">
+        <div class="container contacts-content">
+            <div class="contacts-about">
+                <h2>About Me</h2>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptatem, explicabo!</p>
+            </div>
+            <div class="contacts-form">
+                <form name="contacts" netlify>
+                    <label class="input-label" for="">Full Name</label>
+                    <input class="input-field" type="text" name="fullname" placeholder="Name Surname" required>
+                
+                    <label class="input-label" for="">E-mail</label>
+                    <input class="input-field" type="email" name="email" placeholder="example@mail.com" required>
+
+                    <label class="input-label" for="">Subject</label>
+                    <input class="input-field" type="text" name="subject" placeholder="example subject" required>
+                    
+                    <label class="input-label" for="">Message <span>Optional (max 200 lenght)</span></label>
+                    <textarea class="input-textarea" name="message" placeholder="write here" maxlength="200"></textarea>
+                    
+                    <button class="button">Send</button>
+                </form>
+            </div>  
+
+                <!-- <input type="text" placeholder="Name Surname">
+
+                <input type="email" placeholder="Email Adress">
+
+                <textarea>Lorem ipsum dolor sit amet.</textarea> -->
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container"></div>
+            <div class="copyright">Roy Riddle copyright @2021</div>
+    </footer>
+
+    <div id="backBtn" class="back-to-top" defer></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
